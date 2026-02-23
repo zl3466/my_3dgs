@@ -1,0 +1,74 @@
+
+
+
+python train.py \
+-s "/media/zl3466/新加卷1/dataset/lio_ours/scene_1" \
+-m "/media/zl3466/新加卷1/dataset/lio_ours/scene_1/outputs" \
+--eval \
+--iterations 100000 \
+--test_iterations 5000 50000 
+
+python train.py -s /media/zl3466/新加卷1/dataset/lio_ours/streets/street_1 -i . -r 960 --iterations 100000
+python train.py -s /media/zl3466/新加卷1/dataset/lio_ours/streets/street_4 -m /media/zl3466/新加卷1/dataset/lio_ours/streets/street_4/output --eval -i . -r 2
+
+python train.py \
+-s /media/zl3466/新加卷1/dataset/3dgs/streets_unchained/street_5 \
+-m /media/zl3466/新加卷1/dataset/3dgs/streets_unchained_3dgs/street_5 \
+--eval \
+-i . \
+-r 960 \
+--optimizer_type default \
+--iterations 50000 \
+--test_iterations 1000 2000 5000 10000 20000 30000 40000 50000 \
+--save_iterations 10000 50000
+
+
+python train.py \
+-s /media/zl3466/新加卷1/dataset/3dgs/input/fastlio2_streets_scene_split/scene_0/street_6 \
+-m /media/zl3466/新加卷1/dataset/3dgs/input/fastlio2_streets_scene_split_3dgs/scene_0/street_6 \
+--eval \
+-i . \
+-r 960 \
+--optimizer_type default \
+--iterations 50000 \
+--test_iterations 1000 2000 5000 10000 20000 30000 40000 50000 \
+--save_iterations 10000 50000
+
+python train.py \
+-s /media/zl3466/新加卷1/dataset/3dgs/input/lamm_streets/street_6 \
+-m /media/zl3466/新加卷1/dataset/3dgs/output/lamm_streets/street_6 \
+--eval \
+-i . \
+-r 960 \
+--optimizer_type default \
+--iterations 50000 \
+--test_iterations 1000 2000 3000 5000 8000 10000 20000 30000 40000 50000 \
+--save_iterations 10000 50000
+
+
+python render.py -m /media/zl3466/新加卷1/dataset/lio_ours/streets/street_xx/output
+python metrics.py -m /media/zl3466/新加卷1/dataset/3dgs/streets_unchained_3dgs/street_1/output
+
+python render.py -m /media/zl3466/新加卷1/dataset/3dgs/lamm_streets_3dgs/street_1/output --eval
+python metrics.py -m /media/zl3466/新加卷1/dataset/3dgs/lamm_streets_3dgs/street_1/output
+
+
+bash my_scripts/lamm/train_all_streets.sh
+bash my_scripts/ours/train_all_streets_chained.sh
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ssh zl3466@login.torch.hpc.nyu.edu

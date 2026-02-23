@@ -1,0 +1,4 @@
+# ninja log v7
+0	5545	1771625660072168810	/home/zl3466/Documents/github/gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-37/simple_knn.o	a740c06ff6f7d87
+0	9242	1771625660072168810	/home/zl3466/Documents/github/gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-37/ext.o	18492efc8703c7b3
+1	25289	1771625660073168830	/home/zl3466/Documents/github/gaussian-splatting/submodules/simple-knn/build/temp.linux-x86_64-cpython-37/spatial.o	1bae08df05d5826e

@@ -1,0 +1,668 @@
+==========================================
+Starting training for street_1
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_1/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_1/output [20/02 03:21:10]
+Tensorboard not available: not logging progress [20/02 03:21:10]
+------------LLFF HOLD------------- [20/02 03:21:10]
+Reading camera 401/401 [20/02 03:21:10]
+Loading Training Cameras [20/02 03:21:12]
+Loading Test Cameras [20/02 03:21:23]
+Number of points at initialisation :  331140 [20/02 03:21:25]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:32<1:26:16, 17.39it/s, Loss=0.2635972, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.21076377247478448 PSNR 11.974833226671405 [20/02 03:27:57]
+
+[ITER 10000] Evaluating train: L1 0.21238349080085756 PSNR 11.996592712402345 [20/02 03:27:57]
+
+[ITER 10000] Saving Gaussians [20/02 03:27:57]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [14:25<55:55, 23.84it/s, Loss=0.2060219, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.22775216196097578 PSNR 11.26193162506702 [20/02 03:35:50]
+
+[ITER 20000] Evaluating train: L1 0.15678417384624482 PSNR 13.599403953552248 [20/02 03:35:50]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [20:26<37:58, 30.72it/s, Loss=0.1609516, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.22622482040349173 PSNR 11.279669359618541 [20/02 03:41:52]
+
+[ITER 30000] Evaluating train: L1 0.1250834718346596 PSNR 14.846558570861816 [20/02 03:41:52]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [25:24<31:29, 31.76it/s, Loss=0.1565439, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.22684752736605848 PSNR 11.255747617459765 [20/02 03:46:50]
+
+[ITER 40000] Evaluating train: L1 0.10551032572984696 PSNR 16.09602222442627 [20/02 03:46:50]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [29:42<20:43, 40.20it/s, Loss=0.1617024, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.2310775486277599 PSNR 11.103708472906375 [20/02 03:51:07]
+
+[ITER 50000] Evaluating train: L1 0.09580293744802476 PSNR 16.803643798828126 [20/02 03:51:07]
+
+[ITER 50000] Saving Gaussians [20/02 03:51:07]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [33:41<16:31, 40.34it/s, Loss=0.1377137, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.2341238764279029 PSNR 11.027892888761034 [20/02 03:55:07]
+
+[ITER 60000] Evaluating train: L1 0.0893360510468483 PSNR 17.304346084594727 [20/02 03:55:07]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [38:01<12:52, 38.84it/s, Loss=0.1490137, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.2325698527343133 PSNR 11.068647001303878 [20/02 03:59:27]
+
+[ITER 70000] Evaluating train: L1 0.08776454329490663 PSNR 17.313921356201174 [20/02 03:59:27]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [42:16<08:33, 38.93it/s, Loss=0.1281255, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.23247386179133958 PSNR 11.075054365045885 [20/02 04:03:42]
+
+[ITER 80000] Evaluating train: L1 0.08620451539754868 PSNR 17.734629821777343 [20/02 04:03:42]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [46:13<03:46, 44.08it/s, Loss=0.1774549, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.23320985191008622 PSNR 11.010405643313538 [20/02 04:07:38]
+
+[ITER 90000] Evaluating train: L1 0.0834783747792244 PSNR 17.806678771972656 [20/02 04:07:38]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [50:22<00:00, 33.08it/s, Loss=0.1309562, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.2326796279818404 PSNR 11.038406858257218 [20/02 04:11:48]
+
+[ITER 100000] Evaluating train: L1 0.08500563353300095 PSNR 17.802684783935547 [20/02 04:11:48]
+
+[ITER 100000] Saving Gaussians [20/02 04:11:48]
+
+Training complete. [20/02 04:11:50]
+Finished street_1. Moving to next...
+==========================================
+Starting training for street_2
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_2/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_2/output [20/02 04:11:51]
+Tensorboard not available: not logging progress [20/02 04:11:51]
+------------LLFF HOLD------------- [20/02 04:11:51]
+Reading camera 259/259 [20/02 04:11:51]
+Loading Training Cameras [20/02 04:11:52]
+Loading Test Cameras [20/02 04:11:58]
+Number of points at initialisation :  208354 [20/02 04:11:59]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:43<1:37:57, 15.31it/s, Loss=0.1440901, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.19079960092450635 PSNR 12.805549014698375 [20/02 04:18:42]
+
+[ITER 10000] Evaluating train: L1 0.08469755649566652 PSNR 18.60560188293457 [20/02 04:18:42]
+
+[ITER 10000] Saving Gaussians [20/02 04:18:42]
+Training progress:  20%|███████████████▊                                                               | 20000/100000 [18:06<1:23:15, 16.01it/s, Loss=0.1093129, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.20699363834027087 PSNR 12.217794259389242 [20/02 04:30:06]
+
+[ITER 20000] Evaluating train: L1 0.05830194801092148 PSNR 20.90144958496094 [20/02 04:30:06]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [26:49<51:12, 22.79it/s, Loss=0.0890998, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.19907420128583908 PSNR 12.454890915841768 [20/02 04:38:48]
+
+[ITER 30000] Evaluating train: L1 0.0373383704572916 PSNR 24.110552978515628 [20/02 04:38:48]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [33:33<36:11, 27.63it/s, Loss=0.0888748, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.19491187257297113 PSNR 12.580292152635979 [20/02 04:45:32]
+
+[ITER 40000] Evaluating train: L1 0.0340522225946188 PSNR 25.044631958007812 [20/02 04:45:32]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [39:19<27:38, 30.14it/s, Loss=0.0824759, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.19521079054384521 PSNR 12.562169017213764 [20/02 04:51:18]
+
+[ITER 50000] Evaluating train: L1 0.028429465368390083 PSNR 26.17844047546387 [20/02 04:51:18]
+
+[ITER 50000] Saving Gaussians [20/02 04:51:18]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [44:39<20:00, 33.33it/s, Loss=0.0807355, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.19398406080224298 PSNR 12.602073293743711 [20/02 04:56:39]
+
+[ITER 60000] Evaluating train: L1 0.02950212210416794 PSNR 26.37369728088379 [20/02 04:56:39]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [49:38<14:32, 34.38it/s, Loss=0.0779992, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.1965877657586878 PSNR 12.497731671188816 [20/02 05:01:37]
+
+[ITER 70000] Evaluating train: L1 0.02764013931155205 PSNR 26.69769744873047 [20/02 05:01:37]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [54:26<09:13, 36.10it/s, Loss=0.0569935, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.19608655097809705 PSNR 12.522736664974328 [20/02 05:06:26]
+
+[ITER 80000] Evaluating train: L1 0.026194028556346893 PSNR 27.151667404174805 [20/02 05:06:26]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [59:10<04:36, 36.18it/s, Loss=0.0665660, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.1961042255614743 PSNR 12.528189991459703 [20/02 05:11:09]
+
+[ITER 90000] Evaluating train: L1 0.02442917414009571 PSNR 27.740779113769534 [20/02 05:11:09]
+Training progress: 100%|██████████████████████████████████████████████████████████████████████████████| 100000/100000 [1:03:49<00:00, 26.12it/s, Loss=0.0637019, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.19575657560066745 PSNR 12.54639566305912 [20/02 05:15:48]
+
+[ITER 100000] Evaluating train: L1 0.02445037439465523 PSNR 27.70902557373047 [20/02 05:15:48]
+
+[ITER 100000] Saving Gaussians [20/02 05:15:48]
+
+Training complete. [20/02 05:15:51]
+Finished street_2. Moving to next...
+==========================================
+Starting training for street_3
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_3/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_3/output [20/02 05:15:52]
+Tensorboard not available: not logging progress [20/02 05:15:52]
+------------LLFF HOLD------------- [20/02 05:15:52]
+Reading camera 321/321 [20/02 05:15:52]
+Loading Training Cameras [20/02 05:15:53]
+Loading Test Cameras [20/02 05:16:00]
+Number of points at initialisation :  209951 [20/02 05:16:01]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [07:00<1:36:28, 15.55it/s, Loss=0.2424163, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.20212157288702523 PSNR 12.385664521194085 [20/02 05:23:02]
+
+[ITER 10000] Evaluating train: L1 0.14476433545351028 PSNR 14.66997871398926 [20/02 05:23:02]
+
+[ITER 10000] Saving Gaussians [20/02 05:23:02]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [15:40<58:49, 22.67it/s, Loss=0.1803069, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.23853318102476073 PSNR 11.138952766976706 [20/02 05:31:42]
+
+[ITER 20000] Evaluating train: L1 0.11075547188520432 PSNR 16.396295166015626 [20/02 05:31:42]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [22:10<40:18, 28.95it/s, Loss=0.1224736, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.2469148023462877 PSNR 10.79773402795559 [20/02 05:38:12]
+
+[ITER 30000] Evaluating train: L1 0.0914898343384266 PSNR 17.49791202545166 [20/02 05:38:12]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [27:25<29:49, 33.53it/s, Loss=0.1622612, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.24338632404077346 PSNR 10.900376122172286 [20/02 05:43:27]
+
+[ITER 40000] Evaluating train: L1 0.0853882908821106 PSNR 17.98465061187744 [20/02 05:43:27]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [32:07<21:29, 38.79it/s, Loss=0.1537505, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.24584511594801414 PSNR 10.79817419517331 [20/02 05:48:09]
+
+[ITER 50000] Evaluating train: L1 0.07975212708115578 PSNR 18.620073699951174 [20/02 05:48:09]
+
+[ITER 50000] Saving Gaussians [20/02 05:48:09]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [36:30<17:17, 38.57it/s, Loss=0.1399341, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.24411271657885575 PSNR 10.836507564637719 [20/02 05:52:32]
+
+[ITER 60000] Evaluating train: L1 0.08487881273031235 PSNR 18.451054000854494 [20/02 05:52:32]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [40:42<12:27, 40.15it/s, Loss=0.1241363, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.24305845379102523 PSNR 10.87281043355058 [20/02 05:56:44]
+
+[ITER 70000] Evaluating train: L1 0.06780352741479874 PSNR 19.76631660461426 [20/02 05:56:44]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [44:47<08:04, 41.24it/s, Loss=0.1065831, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.24242836182437294 PSNR 10.884246779651177 [20/02 06:00:49]
+
+[ITER 80000] Evaluating train: L1 0.06563283801078797 PSNR 20.05512275695801 [20/02 06:00:49]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [48:50<03:53, 42.81it/s, Loss=0.1308829, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.24393073069613155 PSNR 10.817256345981505 [20/02 06:04:52]
+
+[ITER 90000] Evaluating train: L1 0.06593895927071572 PSNR 20.168452453613284 [20/02 06:04:52]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [52:52<00:00, 31.52it/s, Loss=0.0995801, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.24579304365850077 PSNR 10.750086947185238 [20/02 06:08:54]
+
+[ITER 100000] Evaluating train: L1 0.06275608241558076 PSNR 20.420514297485354 [20/02 06:08:54]
+
+[ITER 100000] Saving Gaussians [20/02 06:08:54]
+
+Training complete. [20/02 06:08:56]
+Finished street_3. Moving to next...
+==========================================
+Starting training for street_4
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_4/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_4/output [20/02 06:08:57]
+Tensorboard not available: not logging progress [20/02 06:08:57]
+------------LLFF HOLD------------- [20/02 06:08:57]
+Reading camera 1548/1548 [20/02 06:08:57]
+Loading Training Cameras [20/02 06:09:02]
+Loading Test Cameras [20/02 06:09:32]
+Number of points at initialisation :  960273 [20/02 06:09:36]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:46<1:20:25, 18.65it/s, Loss=0.1728593, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.16224153355224846 PSNR 14.101959897070815 [20/02 06:16:24]
+
+[ITER 10000] Evaluating train: L1 0.14786696583032607 PSNR 15.048677825927735 [20/02 06:16:24]
+
+[ITER 10000] Saving Gaussians [20/02 06:16:24]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [14:40<54:33, 24.44it/s, Loss=0.1866685, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.15258623194909587 PSNR 14.399045324817147 [20/02 06:24:18]
+
+[ITER 20000] Evaluating train: L1 0.1321279287338257 PSNR 15.41849822998047 [20/02 06:24:18]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [20:49<40:05, 29.10it/s, Loss=0.1285308, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.15075901611564085 PSNR 14.385220503069691 [20/02 06:30:27]
+
+[ITER 30000] Evaluating train: L1 0.11800608336925507 PSNR 16.366080856323244 [20/02 06:30:27]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [26:11<30:47, 32.48it/s, Loss=0.1632234, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.14912882923465415 PSNR 14.471542215838875 [20/02 06:35:48]
+
+[ITER 40000] Evaluating train: L1 0.1101565107703209 PSNR 16.849586486816406 [20/02 06:35:49]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [31:09<24:03, 34.64it/s, Loss=0.1472864, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.1493573110435427 PSNR 14.502402846346197 [20/02 06:40:46]
+
+[ITER 50000] Evaluating train: L1 0.11345255970954896 PSNR 16.697368621826172 [20/02 06:40:46]
+
+[ITER 50000] Saving Gaussians [20/02 06:40:46]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [35:56<18:05, 36.86it/s, Loss=0.1269880, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.14965529904998454 PSNR 14.442058727913295 [20/02 06:45:34]
+
+[ITER 60000] Evaluating train: L1 0.10157986134290696 PSNR 17.568687438964844 [20/02 06:45:34]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [40:30<13:34, 36.85it/s, Loss=0.1454445, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.14730801786651315 PSNR 14.614744663238525 [20/02 06:50:08]
+
+[ITER 70000] Evaluating train: L1 0.1037416771054268 PSNR 17.445439529418945 [20/02 06:50:08]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [44:58<08:50, 37.70it/s, Loss=0.1586276, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.14784295373048978 PSNR 14.5721810576842 [20/02 06:54:36]
+
+[ITER 80000] Evaluating train: L1 0.1005125291645527 PSNR 17.704568672180176 [20/02 06:54:36]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [49:22<04:21, 38.27it/s, Loss=0.1753279, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.14775228089432127 PSNR 14.578391679783458 [20/02 06:59:00]
+
+[ITER 90000] Evaluating train: L1 0.10161595642566681 PSNR 17.541396713256837 [20/02 06:59:00]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [53:43<00:00, 31.02it/s, Loss=0.1219551, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.1482350902305436 PSNR 14.545761014997344 [20/02 07:03:21]
+
+[ITER 100000] Evaluating train: L1 0.10067969560623169 PSNR 17.55186367034912 [20/02 07:03:21]
+
+[ITER 100000] Saving Gaussians [20/02 07:03:21]
+
+Training complete. [20/02 07:03:25]
+Finished street_4. Moving to next...
+==========================================
+Starting training for street_5
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_5/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_5/output [20/02 07:03:26]
+Tensorboard not available: not logging progress [20/02 07:03:26]
+------------LLFF HOLD------------- [20/02 07:03:26]
+Reading camera 918/918 [20/02 07:03:26]
+Loading Training Cameras [20/02 07:03:30]
+Loading Test Cameras [20/02 07:03:49]
+Number of points at initialisation :  752412 [20/02 07:03:51]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:25<1:25:23, 17.57it/s, Loss=0.1871257, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.1758032262325287 PSNR 13.445573234558106 [20/02 07:10:18]
+
+[ITER 10000] Evaluating train: L1 0.14759376049041747 PSNR 15.377542495727539 [20/02 07:10:18]
+
+[ITER 10000] Saving Gaussians [20/02 07:10:18]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [14:46<58:26, 22.82it/s, Loss=0.1679788, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.1764671790211097 PSNR 13.341444090138312 [20/02 07:18:38]
+
+[ITER 20000] Evaluating train: L1 0.11628193408250809 PSNR 16.238308334350588 [20/02 07:18:38]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [21:23<43:24, 26.87it/s, Loss=0.1327608, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.16600425696891288 PSNR 13.687786110587743 [20/02 07:25:16]
+
+[ITER 30000] Evaluating train: L1 0.0814127802848816 PSNR 18.500861740112306 [20/02 07:25:16]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [26:58<31:06, 32.14it/s, Loss=0.1351447, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.16974055449599806 PSNR 13.569360032288925 [20/02 07:30:50]
+
+[ITER 40000] Evaluating train: L1 0.07800419330596925 PSNR 18.934613037109376 [20/02 07:30:50]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [31:59<24:15, 34.36it/s, Loss=0.1330603, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.17227404149978057 PSNR 13.495759391784668 [20/02 07:35:52]
+
+[ITER 50000] Evaluating train: L1 0.07753106206655502 PSNR 19.08043670654297 [20/02 07:35:52]
+
+[ITER 50000] Saving Gaussians [20/02 07:35:52]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [36:47<18:39, 35.73it/s, Loss=0.1434300, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.1705530986189842 PSNR 13.520714419821035 [20/02 07:40:40]
+
+[ITER 60000] Evaluating train: L1 0.07323805838823319 PSNR 19.331997299194338 [20/02 07:40:40]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [41:21<13:21, 37.43it/s, Loss=0.1307980, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.1712623783427736 PSNR 13.514660893315854 [20/02 07:45:14]
+
+[ITER 70000] Evaluating train: L1 0.07032112777233124 PSNR 19.52008819580078 [20/02 07:45:14]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [45:48<08:43, 38.18it/s, Loss=0.1289933, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.16891301063739736 PSNR 13.604697322845459 [20/02 07:49:41]
+
+[ITER 80000] Evaluating train: L1 0.07311667799949646 PSNR 19.445351028442385 [20/02 07:49:41]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [50:10<04:17, 38.76it/s, Loss=0.1259924, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.1704080735211787 PSNR 13.527123716603155 [20/02 07:54:03]
+
+[ITER 90000] Evaluating train: L1 0.06947423815727234 PSNR 19.36758804321289 [20/02 07:54:03]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [54:29<00:00, 30.59it/s, Loss=0.1444787, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.16889748644569647 PSNR 13.555147751517918 [20/02 07:58:21]
+
+[ITER 100000] Evaluating train: L1 0.06751039996743202 PSNR 19.68874969482422 [20/02 07:58:21]
+
+[ITER 100000] Saving Gaussians [20/02 07:58:21]
+
+Training complete. [20/02 07:58:25]
+Finished street_5. Moving to next...
+==========================================
+Starting training for street_6
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_6/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_6/output [20/02 07:58:26]
+Tensorboard not available: not logging progress [20/02 07:58:26]
+------------LLFF HOLD------------- [20/02 07:58:26]
+Reading camera 554/554 [20/02 07:58:26]
+Loading Training Cameras [20/02 07:58:28]
+Loading Test Cameras [20/02 07:58:40]
+Number of points at initialisation :  393617 [20/02 07:58:41]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:30<1:23:58, 17.86it/s, Loss=0.2049977, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.17911630017416819 PSNR 13.117021969386508 [20/02 08:05:12]
+
+[ITER 10000] Evaluating train: L1 0.14542544931173326 PSNR 14.915974807739259 [20/02 08:05:12]
+
+[ITER 10000] Saving Gaussians [20/02 08:05:12]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [14:46<54:54, 24.28it/s, Loss=0.1493385, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.19620641597679683 PSNR 12.456382914951869 [20/02 08:13:28]
+
+[ITER 20000] Evaluating train: L1 0.13329254388809206 PSNR 15.235580062866212 [20/02 08:13:28]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [20:54<38:40, 30.16it/s, Loss=0.1706490, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.19779212783489908 PSNR 12.306155463627405 [20/02 08:19:36]
+
+[ITER 30000] Evaluating train: L1 0.09718841090798379 PSNR 17.479534339904784 [20/02 08:19:36]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [25:52<26:17, 38.03it/s, Loss=0.1352084, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.19836531430482865 PSNR 12.224406351361955 [20/02 08:24:34]
+
+[ITER 40000] Evaluating train: L1 0.09449290186166764 PSNR 17.705603218078615 [20/02 08:24:34]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [30:16<21:03, 39.58it/s, Loss=0.0998199, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.20438065156340599 PSNR 12.029856388909476 [20/02 08:28:59]
+
+[ITER 50000] Evaluating train: L1 0.08450186923146248 PSNR 18.59669361114502 [20/02 08:28:59]
+
+[ITER 50000] Saving Gaussians [20/02 08:28:59]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [34:22<15:51, 42.04it/s, Loss=0.1112964, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.2033625025834356 PSNR 11.998877457209996 [20/02 08:33:05]
+
+[ITER 60000] Evaluating train: L1 0.07833023369312286 PSNR 19.00344467163086 [20/02 08:33:05]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [38:14<11:26, 43.72it/s, Loss=0.1469467, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.20272426498787743 PSNR 12.03445714541844 [20/02 08:36:57]
+
+[ITER 70000] Evaluating train: L1 0.07951747328042985 PSNR 19.002536392211915 [20/02 08:36:57]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [41:58<07:20, 45.41it/s, Loss=0.1167560, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.2028784003640924 PSNR 12.00530685697283 [20/02 08:40:41]
+
+[ITER 80000] Evaluating train: L1 0.07437577396631241 PSNR 19.367152214050293 [20/02 08:40:41]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [45:37<03:35, 46.39it/s, Loss=0.1197615, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.2020808256098202 PSNR 12.043208496911184 [20/02 08:44:19]
+
+[ITER 90000] Evaluating train: L1 0.07010985463857651 PSNR 19.59690742492676 [20/02 08:44:19]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [49:12<00:00, 33.87it/s, Loss=0.1106314, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.20335686717714582 PSNR 12.002682290758406 [20/02 08:47:54]
+
+[ITER 100000] Evaluating train: L1 0.06920241266489029 PSNR 19.67813377380371 [20/02 08:47:54]
+
+[ITER 100000] Saving Gaussians [20/02 08:47:54]
+
+Training complete. [20/02 08:47:56]
+Finished street_6. Moving to next...
+==========================================
+Starting training for street_7
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_7/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_7/output [20/02 08:47:57]
+Tensorboard not available: not logging progress [20/02 08:47:57]
+------------LLFF HOLD------------- [20/02 08:47:57]
+Reading camera 610/610 [20/02 08:47:57]
+Loading Training Cameras [20/02 08:48:00]
+Loading Test Cameras [20/02 08:48:13]
+Number of points at initialisation :  576611 [20/02 08:48:14]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:33<1:28:38, 16.92it/s, Loss=0.2042008, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.1841484775597399 PSNR 13.064233005820931 [20/02 08:54:49]
+
+[ITER 10000] Evaluating train: L1 0.16406446993350984 PSNR 14.424191665649415 [20/02 08:54:49]
+
+[ITER 10000] Saving Gaussians [20/02 08:54:49]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [15:11<57:56, 23.01it/s, Loss=0.2092230, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.1885617481810706 PSNR 12.897699876265094 [20/02 09:03:26]
+
+[ITER 20000] Evaluating train: L1 0.10823489874601365 PSNR 16.6616117477417 [20/02 09:03:26]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [21:44<40:21, 28.91it/s, Loss=0.1564917, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.18567094110049212 PSNR 12.905083990716316 [20/02 09:09:59]
+
+[ITER 30000] Evaluating train: L1 0.08834686279296876 PSNR 17.996136474609376 [20/02 09:09:59]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [27:05<30:37, 32.65it/s, Loss=0.1562107, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.18543892169927623 PSNR 12.833753300951674 [20/02 09:15:20]
+
+[ITER 40000] Evaluating train: L1 0.08018737882375718 PSNR 18.464747619628906 [20/02 09:15:20]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [31:51<22:58, 36.28it/s, Loss=0.1228758, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.1873185650094763 PSNR 12.73407642562668 [20/02 09:20:07]
+
+[ITER 50000] Evaluating train: L1 0.07757650762796403 PSNR 18.783163833618165 [20/02 09:20:07]
+
+[ITER 50000] Saving Gaussians [20/02 09:20:07]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [36:22<17:18, 38.53it/s, Loss=0.1184436, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.18772160697292972 PSNR 12.682601730544846 [20/02 09:24:37]
+
+[ITER 60000] Evaluating train: L1 0.07487811222672462 PSNR 18.801210021972658 [20/02 09:24:37]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [40:38<12:23, 40.36it/s, Loss=0.1132476, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.1899741625824532 PSNR 12.630998983011619 [20/02 09:28:53]
+
+[ITER 70000] Evaluating train: L1 0.07798938900232316 PSNR 18.780924606323243 [20/02 09:28:53]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [44:49<08:06, 41.10it/s, Loss=0.1229219, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.18891535554226344 PSNR 12.645718648836212 [20/02 09:33:04]
+
+[ITER 80000] Evaluating train: L1 0.07229257076978683 PSNR 19.144176864624026 [20/02 09:33:04]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [48:56<04:02, 41.27it/s, Loss=0.1163731, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.191097757065451 PSNR 12.533184503580069 [20/02 09:37:12]
+
+[ITER 90000] Evaluating train: L1 0.0685791864991188 PSNR 19.369974899291993 [20/02 09:37:12]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [53:00<00:00, 31.45it/s, Loss=0.1191417, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.1869893101128665 PSNR 12.70115935338008 [20/02 09:41:15]
+
+[ITER 100000] Evaluating train: L1 0.06991718634963036 PSNR 19.467922592163088 [20/02 09:41:15]
+
+[ITER 100000] Saving Gaussians [20/02 09:41:15]
+
+Training complete. [20/02 09:41:18]
+Finished street_7. Moving to next...
+==========================================
+Starting training for street_8
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_8/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_8/output [20/02 09:41:19]
+Tensorboard not available: not logging progress [20/02 09:41:19]
+------------LLFF HOLD------------- [20/02 09:41:19]
+Reading camera 405/405 [20/02 09:41:19]
+Loading Training Cameras [20/02 09:41:21]
+Loading Test Cameras [20/02 09:41:30]
+Number of points at initialisation :  487495 [20/02 09:41:31]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:58<1:36:29, 15.55it/s, Loss=0.1926463, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.18323245571524488 PSNR 12.907983620961508 [20/02 09:48:30]
+
+[ITER 10000] Evaluating train: L1 0.14149989783763886 PSNR 15.306653785705567 [20/02 09:48:30]
+
+[ITER 10000] Saving Gaussians [20/02 09:48:30]
+Training progress:  20%|███████████████▊                                                               | 20000/100000 [16:51<1:10:12, 18.99it/s, Loss=0.1085570, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.1832027487895068 PSNR 12.713235443713618 [20/02 09:58:23]
+
+[ITER 20000] Evaluating train: L1 0.07561915218830109 PSNR 19.14112434387207 [20/02 09:58:23]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [24:18<45:50, 25.45it/s, Loss=0.1111486, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.17724505563577017 PSNR 13.0475741741704 [20/02 10:05:50]
+
+[ITER 30000] Evaluating train: L1 0.06308533176779747 PSNR 20.268811798095705 [20/02 10:05:50]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [30:12<32:00, 31.25it/s, Loss=0.1061051, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.1806541860980146 PSNR 12.93304142297483 [20/02 10:11:44]
+
+[ITER 40000] Evaluating train: L1 0.056795891374349594 PSNR 20.623130798339844 [20/02 10:11:44]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [35:21<24:24, 34.14it/s, Loss=0.1127482, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.17928249461978088 PSNR 12.995341394461837 [20/02 10:16:53]
+
+[ITER 50000] Evaluating train: L1 0.05519635900855065 PSNR 21.014223098754883 [20/02 10:16:53]
+
+[ITER 50000] Saving Gaussians [20/02 10:16:53]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [40:07<18:05, 36.86it/s, Loss=0.1138862, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.18031823328312704 PSNR 12.94115686416626 [20/02 10:21:39]
+
+[ITER 60000] Evaluating train: L1 0.05153178125619889 PSNR 21.43039245605469 [20/02 10:21:39]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [44:36<13:04, 38.24it/s, Loss=0.1026149, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.18216892463319442 PSNR 12.822320620218912 [20/02 10:26:08]
+
+[ITER 70000] Evaluating train: L1 0.04901503846049309 PSNR 21.65438461303711 [20/02 10:26:08]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [48:54<08:28, 39.34it/s, Loss=0.0902475, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.18322712329088472 PSNR 12.789776680516262 [20/02 10:30:26]
+
+[ITER 80000] Evaluating train: L1 0.048417650163173676 PSNR 21.804957962036134 [20/02 10:30:26]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [53:06<04:11, 39.82it/s, Loss=0.1049382, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.18353177373315774 PSNR 12.772662461972704 [20/02 10:34:38]
+
+[ITER 90000] Evaluating train: L1 0.04626230299472809 PSNR 22.18992385864258 [20/02 10:34:38]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [57:14<00:00, 29.11it/s, Loss=0.1060384, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.1795869598201677 PSNR 12.953173730887618 [20/02 10:38:46]
+
+[ITER 100000] Evaluating train: L1 0.045535537600517276 PSNR 22.21585464477539 [20/02 10:38:46]
+
+[ITER 100000] Saving Gaussians [20/02 10:38:46]
+
+Training complete. [20/02 10:38:49]
+Finished street_8. Moving to next...
+==========================================
+Starting training for street_9
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_9/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_9/output [20/02 10:38:50]
+Tensorboard not available: not logging progress [20/02 10:38:50]
+------------LLFF HOLD------------- [20/02 10:38:50]
+Reading camera 407/407 [20/02 10:38:50]
+Loading Training Cameras [20/02 10:38:53]
+Loading Test Cameras [20/02 10:39:02]
+Number of points at initialisation :  488286 [20/02 10:39:03]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [06:57<1:25:08, 17.62it/s, Loss=0.1348856, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.1705677282868647 PSNR 13.576017473258224 [20/02 10:46:01]
+
+[ITER 10000] Evaluating train: L1 0.16443217247724534 PSNR 13.996638679504395 [20/02 10:46:01]
+
+[ITER 10000] Saving Gaussians [20/02 10:46:01]
+Training progress:  20%|███████████████▊                                                               | 20000/100000 [16:44<1:08:19, 19.51it/s, Loss=0.1421613, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.1715316813366086 PSNR 13.315520679249483 [20/02 10:55:48]
+
+[ITER 20000] Evaluating train: L1 0.10494044423103333 PSNR 16.836328125 [20/02 10:55:48]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [24:01<44:50, 26.01it/s, Loss=0.1059505, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.17314674369260377 PSNR 13.213062473371917 [20/02 11:03:05]
+
+[ITER 30000] Evaluating train: L1 0.07826116681098938 PSNR 18.482995986938477 [20/02 11:03:05]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [29:49<31:31, 31.73it/s, Loss=0.1016290, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.17262866085066514 PSNR 13.230736489389457 [20/02 11:08:53]
+
+[ITER 40000] Evaluating train: L1 0.0716680720448494 PSNR 19.16866111755371 [20/02 11:08:53]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [34:51<24:09, 34.49it/s, Loss=0.0935427, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.17221296739344502 PSNR 13.217849712745815 [20/02 11:13:55]
+
+[ITER 50000] Evaluating train: L1 0.06449531689286232 PSNR 19.98560943603516 [20/02 11:13:55]
+
+[ITER 50000] Saving Gaussians [20/02 11:13:55]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [39:29<17:57, 37.13it/s, Loss=0.0908905, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.1752532777540824 PSNR 13.042855973337211 [20/02 11:18:33]
+
+[ITER 60000] Evaluating train: L1 0.060300523042678834 PSNR 20.295615386962893 [20/02 11:18:33]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [43:49<12:59, 38.50it/s, Loss=0.1024417, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.17356017056633444 PSNR 13.111611254074994 [20/02 11:22:52]
+
+[ITER 70000] Evaluating train: L1 0.05842736959457398 PSNR 20.46239585876465 [20/02 11:22:52]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [47:58<08:06, 41.13it/s, Loss=0.1135512, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.17598251501719156 PSNR 13.026410261789957 [20/02 11:27:01]
+
+[ITER 80000] Evaluating train: L1 0.05631531774997711 PSNR 20.807307434082034 [20/02 11:27:02]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [52:00<04:01, 41.34it/s, Loss=0.0850584, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.17589129303015916 PSNR 13.056726839028153 [20/02 11:31:04]
+
+[ITER 90000] Evaluating train: L1 0.05455453842878342 PSNR 21.15743560791016 [20/02 11:31:04]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [55:57<00:00, 29.78it/s, Loss=0.0863277, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.17578379619939655 PSNR 13.059763683992273 [20/02 11:35:01]
+
+[ITER 100000] Evaluating train: L1 0.05071053802967072 PSNR 21.468934249877933 [20/02 11:35:01]
+
+[ITER 100000] Saving Gaussians [20/02 11:35:01]
+
+Training complete. [20/02 11:35:04]
+Finished street_9. Moving to next...
+==========================================
+Starting training for street_10
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_10/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_10/output [20/02 11:35:05]
+Tensorboard not available: not logging progress [20/02 11:35:05]
+------------LLFF HOLD------------- [20/02 11:35:05]
+Reading camera 545/545 [20/02 11:35:05]
+Loading Training Cameras [20/02 11:35:08]
+Loading Test Cameras [20/02 11:35:19]
+Number of points at initialisation :  565061 [20/02 11:35:21]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [07:01<1:29:41, 16.72it/s, Loss=0.2118159, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.18156405279169913 PSNR 13.082071594569994 [20/02 11:42:23]
+
+[ITER 10000] Evaluating train: L1 0.15147663354873658 PSNR 14.546934318542482 [20/02 11:42:23]
+
+[ITER 10000] Saving Gaussians [20/02 11:42:23]
+Training progress:  20%|████████████████▏                                                                | 20000/100000 [15:42<59:49, 22.29it/s, Loss=0.1882074, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.19294889897539996 PSNR 12.630506404931994 [20/02 11:51:04]
+
+[ITER 20000] Evaluating train: L1 0.09216424226760865 PSNR 17.794260406494143 [20/02 11:51:04]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [22:18<41:37, 28.02it/s, Loss=0.1551836, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.18961782947830533 PSNR 12.751707857933598 [20/02 11:57:40]
+
+[ITER 30000] Evaluating train: L1 0.06898388862609864 PSNR 19.834738540649415 [20/02 11:57:40]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [28:16<33:33, 29.79it/s, Loss=0.1105078, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.19248255828152533 PSNR 12.603204547495082 [20/02 12:03:38]
+
+[ITER 40000] Evaluating train: L1 0.06276686862111092 PSNR 20.516339492797854 [20/02 12:03:38]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [33:35<26:31, 31.42it/s, Loss=0.1470249, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.19227176461962686 PSNR 12.603431045145228 [20/02 12:08:57]
+
+[ITER 50000] Evaluating train: L1 0.058308622986078265 PSNR 20.85647087097168 [20/02 12:08:57]
+
+[ITER 50000] Saving Gaussians [20/02 12:08:57]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [38:34<18:32, 35.97it/s, Loss=0.1287098, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.19176319111948428 PSNR 12.593618233998617 [20/02 12:13:56]
+
+[ITER 60000] Evaluating train: L1 0.056664546579122545 PSNR 21.048063278198242 [20/02 12:13:56]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [43:14<13:23, 37.31it/s, Loss=0.1324787, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.19137458308883334 PSNR 12.634863694508871 [20/02 12:18:36]
+
+[ITER 70000] Evaluating train: L1 0.05684283077716828 PSNR 21.112696075439455 [20/02 12:18:36]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [47:33<07:54, 42.19it/s, Loss=0.1410621, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.19227326920498972 PSNR 12.609498376431672 [20/02 12:22:55]
+
+[ITER 80000] Evaluating train: L1 0.05078541785478592 PSNR 21.66370849609375 [20/02 12:22:55]
+Training progress:  90%|████████████████████████████████████████████████████████████████████████▉        | 90000/100000 [51:32<03:52, 42.94it/s, Loss=0.1091968, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.19383065402507782 PSNR 12.535772088645162 [20/02 12:26:53]
+
+[ITER 90000] Evaluating train: L1 0.049292688816785814 PSNR 21.838654708862308 [20/02 12:26:53]
+Training progress: 100%|████████████████████████████████████████████████████████████████████████████████| 100000/100000 [55:28<00:00, 30.04it/s, Loss=0.0987528, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.19441764272641446 PSNR 12.504577277363211 [20/02 12:30:50]
+
+[ITER 100000] Evaluating train: L1 0.05182582512497902 PSNR 21.56278762817383 [20/02 12:30:50]
+
+[ITER 100000] Saving Gaussians [20/02 12:30:50]
+
+Training complete. [20/02 12:30:53]
+Finished street_10. Moving to next...
+==========================================
+Starting training for street_11
+==========================================
+Optimizing /media/zl3466/新加卷1/dataset/lio_ours/streets/street_11/output
+Output folder: /media/zl3466/新加卷1/dataset/lio_ours/streets/street_11/output [20/02 12:30:54]
+Tensorboard not available: not logging progress [20/02 12:30:54]
+------------LLFF HOLD------------- [20/02 12:30:54]
+Reading camera 126/126 [20/02 12:30:54]
+Loading Training Cameras [20/02 12:30:55]
+Loading Test Cameras [20/02 12:30:59]
+Number of points at initialisation :  256071 [20/02 12:30:59]
+Training progress:  10%|███████▉                                                                       | 10000/100000 [07:09<1:46:17, 14.11it/s, Loss=0.1571522, Depth Loss=0.0000000]
+[ITER 10000] Evaluating test: L1 0.2301121731288731 PSNR 11.307913959026337 [20/02 12:38:08]
+
+[ITER 10000] Evaluating train: L1 0.08061777353286743 PSNR 18.78938407897949 [20/02 12:38:08]
+
+[ITER 10000] Saving Gaussians [20/02 12:38:08]
+Training progress:  20%|███████████████▊                                                               | 20000/100000 [19:34<1:27:45, 15.19it/s, Loss=0.1107670, Depth Loss=0.0000000]
+[ITER 20000] Evaluating test: L1 0.21570494072511792 PSNR 11.596424102783203 [20/02 12:50:33]
+
+[ITER 20000] Evaluating train: L1 0.046313127502799034 PSNR 23.156192016601565 [20/02 12:50:33]
+Training progress:  30%|████████████████████████▎                                                        | 30000/100000 [29:08<59:00, 19.77it/s, Loss=0.0759052, Depth Loss=0.0000000]
+[ITER 30000] Evaluating test: L1 0.1969283977523446 PSNR 12.232549548149109 [20/02 13:00:07]
+
+[ITER 30000] Evaluating train: L1 0.03418496623635292 PSNR 25.549621200561525 [20/02 13:00:07]
+Training progress:  40%|████████████████████████████████▍                                                | 40000/100000 [36:21<39:58, 25.02it/s, Loss=0.0549850, Depth Loss=0.0000000]
+[ITER 40000] Evaluating test: L1 0.1869250452145934 PSNR 12.597966253757477 [20/02 13:07:21]
+
+[ITER 40000] Evaluating train: L1 0.02838218715041876 PSNR 27.006013107299808 [20/02 13:07:21]
+Training progress:  50%|████████████████████████████████████████▌                                        | 50000/100000 [42:41<29:05, 28.65it/s, Loss=0.0603485, Depth Loss=0.0000000]
+[ITER 50000] Evaluating test: L1 0.18307778425514698 PSNR 12.763028800487518 [20/02 13:13:40]
+
+[ITER 50000] Evaluating train: L1 0.024215795472264292 PSNR 28.192903900146487 [20/02 13:13:40]
+
+[ITER 50000] Saving Gaussians [20/02 13:13:40]
+Training progress:  60%|████████████████████████████████████████████████▌                                | 60000/100000 [48:33<21:47, 30.60it/s, Loss=0.0607092, Depth Loss=0.0000000]
+[ITER 60000] Evaluating test: L1 0.18006725329905748 PSNR 12.909843981266022 [20/02 13:19:32]
+
+[ITER 60000] Evaluating train: L1 0.02378065325319767 PSNR 28.516269302368165 [20/02 13:19:32]
+Training progress:  70%|████████████████████████████████████████████████████████▋                        | 70000/100000 [54:03<15:25, 32.42it/s, Loss=0.0481217, Depth Loss=0.0000000]
+[ITER 70000] Evaluating test: L1 0.17871723137795925 PSNR 12.988797783851624 [20/02 13:25:03]
+
+[ITER 70000] Evaluating train: L1 0.02309874948114157 PSNR 28.845693588256836 [20/02 13:25:03]
+Training progress:  80%|████████████████████████████████████████████████████████████████▊                | 80000/100000 [59:17<10:22, 32.15it/s, Loss=0.0600196, Depth Loss=0.0000000]
+[ITER 80000] Evaluating test: L1 0.18031886126846075 PSNR 12.88245141506195 [20/02 13:30:16]
+
+[ITER 80000] Evaluating train: L1 0.022046218626201153 PSNR 28.933852386474612 [20/02 13:30:16]
+Training progress:  90%|███████████████████████████████████████████████████████████████████████        | 90000/100000 [1:04:29<05:17, 31.51it/s, Loss=0.0413024, Depth Loss=0.0000000]
+[ITER 90000] Evaluating test: L1 0.17957681883126497 PSNR 12.93980348110199 [20/02 13:35:29]
+
+[ITER 90000] Evaluating train: L1 0.022156748175621035 PSNR 29.294923400878908 [20/02 13:35:29]
+Training progress: 100%|██████████████████████████████████████████████████████████████████████████████| 100000/100000 [1:09:40<00:00, 23.92it/s, Loss=0.0475234, Depth Loss=0.0000000]
+
+[ITER 100000] Evaluating test: L1 0.17787179443985224 PSNR 12.976507723331451 [20/02 13:40:40]
+
+[ITER 100000] Evaluating train: L1 0.020179282501339914 PSNR 30.012425613403323 [20/02 13:40:40]
+
+[ITER 100000] Saving Gaussians [20/02 13:40:40]
